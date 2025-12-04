@@ -1,0 +1,143 @@
+<html>
+<head>
+  <title>Cafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><img src="logo.jpg" alt="Cafe Bliss Logo"></header>
+  <nav class="side-menu">
+    <ul>
+      <li><a href="#coffee">☕ Coffee</a></li>
+      <li><a href="#drinks">🥤 Drinks</a></li>
+      <li><a href="#desserts">🍰 Desserts</a></li>
+      <li><a href="#contact">📞 Contact Us</a></li>
+    </ul>
+  </nav>
+  <div class="layout">
+    <main class="menu-area">
+      <section class="menu-section" id="coffee">
+        <h2>☕ Coffee</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="espresso.webp" alt="Espresso">
+            <h3>Espresso</h3>
+            <p>₹100</p>
+            <button onclick="addItem('Espresso', 100)">Add</button>
+          </div>
+          <div class="menu-item">
+            <img src="americano.jpeg" alt="Americano">
+            <h3>Americano</h3>
+            <p>₹110</p>
+            <button onclick="addItem('Americano', 110)">Add</button>
+          </div>
+          <div class="menu-item">
+            <img src="latte.jpeg" alt="Latte">
+            <h3>Latte</h3>
+            <p>₹110</p>
+            <button onclick="addItem('Latte', 110)">Add</button>
+          </div>
+          <div class="menu-item">
+            <img src="cappuccino.jpeg" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>₹120</p>
+            <button onclick="addItem('Cappuccino', 120)">Add</button>
+          </div>
+          <div class="menu-item">
+            <img src="mocha.jpeg" alt="Mocha">
+            <h3>Mocha</h3>
+            <p>₹130</p>
+            <button onclick="addItem('Mocha', 130)">Add</button>
+          </div>
+        </div>
+      </section>
+      <section class="menu-section" id="drinks">
+        <h2>🥤 Drinks</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="cocacola.jpeg" alt="Coca Cola">
+            <h3>Coca Cola</h3>
+            <p>₹30</p>
+            <button onclick="addItem('Coca Cola', 30)">Add</button>
+          </div>
+          <div class="menu-item">
+            <img src="greentea.jpg" alt="Green Tea">
+            <h3>Green Tea</h3>
+            <p>₹40</p>
+            <button onclick="addItem('Green Tea', 40)">Add</button>
+          </div>
+          <div class="menu-item">
+            <img src="mixedfruit.jpg" alt="Mixed Fruit">
+            <h3>Mixed Fruit Juice</h3>
+            <p>₹60</p>
+            <button onclick="addItem('Fruit Juice', 60)">Add</button>
+          </div>
+          <div class="menu-item">
+            <img src="icedtea.jpg" alt="Iced Tea">
+            <h3>Iced Tea</h3>
+            <p>₹60</p>
+            <button onclick="addItem('Iced Tea', 60)">Add</button>
+          </div>
+          <div class="menu-item">
+            <img src="smoothie.avif" alt="Smoothie">
+            <h3>Smoothie</h3>
+            <p>₹80</p>
+            <button onclick="addItem('Smoothie', 80)">Add</button>
+          </div>
+        </div>
+      </section>
+      <section class="menu-section" id="desserts">
+        <h2>🍰 Desserts</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="butter.jpeg" alt="Butterscotch Cake">
+            <h3>Butterscotch Cake</h3>
+            <p>₹50</p>
+            <button onclick="addItem('Butterscotch Cake', 50)">Add</button>
+          </div>
+          <div class="menu-item">
+            <img src="chococake.jpeg" alt="Chocolate Cake">
+            <h3>Chocolate Cake</h3>
+            <p>₹65</p>
+            <button onclick="addItem('Chocolate Cake', 65)">Add</button>
+          </div>
+          <div class="menu-item">
+            <img src="redvelvet.jpeg" alt="Red Velvet Cake">
+            <h3>Red Velvet Cake</h3>
+            <p>₹90</p>
+            <button onclick="addItem('Red Velvet', 90)">Add</button>
+          </div>
+        <div class="menu-item">
+           <img src="bice.jpeg" alt="Butterscotch IceCream"> 
+           <h3>Butterscoth IceCream</h3>
+            <p>₹70</p>
+             <button onclick="addItem('Butterscoth IceCream', 70)">Add</button> 
+            </div> <div class="menu-item"> 
+              <img src="sice.jpeg" alt="Strawberry IceCream">
+               <h3>Strawberry IceCream</h3> <p>₹70</p> 
+               <button onclick="addItem('Strawberry IceCream', 70)">Add</button> 
+              </div> <div class="menu-item">
+                 <img src="cice.jpeg" alt="Chocolate IceCream">
+                  <h3>Chocolate IceCream</h3> <p>₹80</p> 
+                  <button onclick="addItem('Chocolate IceCream', 80)">Add</button> 
+                </div></div>
+      </section>
+      <section class="menu-section" id="contact">
+        <h2>📞 Contact Us</h2>
+        <p>Email: cafe@gmail.com</p>
+        <p>Phone: +91 63044464667</p>
+      </section>
+    </main>
+    <aside class="order-area">
+      <h2>Your Order 📝</h2>
+      <ul id="order-list"></ul>
+      <div class="order-total">
+        Total: ₹<span id="total-price">0</span>
+      </div>
+      <button class="place-order" onclick="placeOrder()">Place Order</button>
+      <button class="clear-order" onclick="clearOrder()">Clear Order</button>
+      <div id="order-summary" style="margin-top: 10px; color: green;"></div>
+    </aside>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
